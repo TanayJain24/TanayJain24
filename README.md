@@ -26,18 +26,28 @@ $ echo $STATUS
 looking for summer 2027 internships
 ```
 
-## 🛠️ What I'm working on
+## 🧭 Where I've worked
 
-| | Where | What |
-|---|---|---|
-| 🏛️ | **Pantheon**, CTO | Leading a 5-person team on an edtech platform used by 12,000+ students across 50+ high schools. Next.js + Supabase on Vercel, under 30 ms server responses at 500 concurrent users, Redis rate limiting on every endpoint, and FERPA/COPPA safeguards. |
-| 🌊 | **Purdue IEEE ROV**, VP + software | Vision for our underwater robot: real-time object detection at 92.6% accuracy, stereo depth with 18% less error, depth maps → 3D point clouds, 360° photospheres. |
-| 🏎️ | **RacingGenerations**, side project | Neural-network drivers that teach themselves to race in TORCS. Generation 912 is 0.19 s off the fastest hand-coded bot. |
+**🏛️ Pantheon** · CTO · *2024 – now*<br>
+Leading a 5-person team building an edtech platform used by 12,000+ students across 50+ high schools.
+Built on Next.js + Supabase + Vercel, with server responses under 30 ms at 500 concurrent users. Every
+endpoint has Redis rate limiting, and the platform has FERPA/COPPA privacy safeguards.
 
-**Before that:**
-- 🍎 **Apple**, SWE intern (summer 2026): built and productionized AI video generation for an internal platform with 200K+ users, and made the workflow 4× faster
-- 🛒 **R&D Venture Studio**, SWE: an e-commerce automation platform with inventory sync, supplier selection and delivery tracking
-- 🌍 **Boundary RSS**, SWE intern: CNNs on 5 TB+ of seismic data, with 23% better hydrocarbon boundary detection
+**🌊 Purdue IEEE ROV** · Vice President + Software · *2024 – now*<br>
+Computer vision for our underwater robot. I built a real-time object detection pipeline (92.6% accuracy) and stereo depth estimation with 18% less error.
+Depth maps become 3D point clouds, and I added 360° photosphere stitching for underwater visualization.
+
+**🍎 Apple** · Software Engineer Intern · *Summer 2026*<br>
+Built and productionized AI video generation for an internal platform with 200K+ users and made the end-to-end workflow 4× faster.
+Integrated 15+ HeyGen APIs and worked with HeyGen on Apple's API requirements.
+
+**🚀 R&D Venture Studio** (startup accelerator) · Software Engineer · *2025 – 2026*<br>
+Built an end-to-end e-commerce automation platform with inventory sync, supplier selection,
+delivery tracking, and analytics on every stage.
+
+**🌍 Boundary RSS** · Software Engineer Intern · *Summer 2025*<br>
+Trained CNNs on 5 TB+ of seismic data to find hydrocarbon boundaries, with 23% better detection accuracy. Used 3D viscoelastic modeling
+and Kirchhoff migration to make depth conversion 38.8% faster.
 
 ## 🔭 Things I've built
 

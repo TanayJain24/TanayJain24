@@ -29,7 +29,7 @@ looking for new startup opportunities
 ## 🧭 Where I've worked
 
 <table>
-<tr><th width="320" align="left">Role</th><th align="left">What I did</th></tr>
+<tr><th align="left">Role</th><th align="left">What I did</th></tr>
 <tr><td>🌊 <b>Purdue&nbsp;IEEE&nbsp;ROV</b><br>Vice&nbsp;President&nbsp;+&nbsp;Software<br><i>2024&nbsp;–&nbsp;now</i></td>
 <td>Real-time underwater object detection (92.6% accuracy), stereo depth with 18% less error, and 3D point clouds from depth maps.</td></tr>
 <tr><td>🏛️ <b>Pantheon</b><br>CTO<br><i>2024&nbsp;–&nbsp;Nov&nbsp;2026</i></td>

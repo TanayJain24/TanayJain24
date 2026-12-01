@@ -1,6 +1,6 @@
 # Hey, I'm Tanay 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F97316&width=640&lines=AI+%2B+CS+%40+Purdue;Evolving+race+car+drivers+in+TORCS;CTO+%40+Pantheon+%E2%80%94+12%2C000%2B+students;Building+vision+for+an+underwater+robot)](https://etanayjain.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F97316&width=640&lines=AI+%40+Purdue;Evolving+race+car+drivers+in+TORCS;CTO+%40+Pantheon+%E2%80%94+12%2C000%2B+students;Building+vision+for+an+underwater+robot)](https://etanayjain.com)
 
 [![Website](https://img.shields.io/badge/etanayjain.com-111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://etanayjain.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanay-jain27/)
@@ -8,13 +8,13 @@
 
 ## 💫 About me
 
-I'm a junior at Purdue studying **Artificial Intelligence** I like projects that
+I'm a junior at Purdue studying **Artificial Intelligence**. I like projects that
 have a number I can push (accuracy, lap time, latency) and a demo I can actually show someone, so most of what's below
 has both.
 
 ```console
 $ whoami
-tanay jain · purdue '28 · ai + cs
+tanay jain · purdue '28 · artificial intelligence
 
 $ cat interests.txt
 evolutionary algorithms · computer vision · agents that do real work · making things fast

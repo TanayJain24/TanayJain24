@@ -8,7 +8,7 @@
 
 ## 💫 About me
 
-I'm a junior at Purdue studying **Artificial Intelligence + Computer Science** (minor in Business Economics). I like projects that
+I'm a junior at Purdue studying **Artificial Intelligence** I like projects that
 have a number I can push (accuracy, lap time, latency) and a demo I can actually show someone, so most of what's below
 has both.
 
@@ -82,4 +82,3 @@ looking for summer 2027 internships
 
 Want to talk evolutionary AI, vision, agents, or anything that's on my site? My inbox is open: **jain729@purdue.edu**
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)

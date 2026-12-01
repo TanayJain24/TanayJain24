@@ -23,7 +23,7 @@ $ ls ~/work
 apple/  pantheon/  purdue-rov/  racing-generations/  tanayos/  quantlab/
 
 $ echo $STATUS
-looking for summer 2027 internships
+looking for new startup opportunities
 ```
 
 ## 🧭 Where I've worked

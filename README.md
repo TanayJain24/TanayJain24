@@ -48,12 +48,6 @@ looking for summer 2027 internships
 - **[Portfolio](https://github.com/TanayJain24/portfolio)**: [etanayjain.com](https://etanayjain.com), where most of the above is runnable in the browser.
 - **Purdue IEEE ROV** ([org](https://github.com/purduerov)): [X19-Surface](https://github.com/purduerov/X19-Surface) (topside control: video, telemetry, ZeroMQ) and [X18-CV](https://github.com/purduerov/X18-CV) (computer vision)
 
-## 📊 By the numbers
-
-| 👥 12,000+ | ⏱️ 0.19 s | 🎯 92.6% | ⚡ 4× | 🧪 775 |
-|:---:|:---:|:---:|:---:|:---:|
-| students on Pantheon | off TORCS's fastest bot, from pure evolution | underwater detection accuracy | faster AI video workflow at Apple | trading strategies put through QuantLab's overfitting gates |
-
 ## 💻 Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)

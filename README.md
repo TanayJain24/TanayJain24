@@ -28,13 +28,19 @@ looking for summer 2027 internships
 
 ## 🧭 Where I've worked
 
-| Role | What I did |
-|:---|:---|
-| 🌊 **Purdue IEEE ROV**<br>Vice President + Software<br>*2024 – now* | Computer vision for our underwater robot. I built a real-time object detection pipeline (92.6% accuracy) and stereo depth estimation with 18% less error. Depth maps become 3D point clouds, and I added 360° photosphere stitching for underwater visualization. |
-| 🏛️ **Pantheon**<br>CTO<br>*2024 – Nov 2026* | Led a 5-person team building an edtech platform used by 12,000+ students across 50+ high schools. Built on Next.js + Supabase + Vercel, with server responses under 30 ms at 500 concurrent users, Redis rate limiting on every endpoint, and FERPA/COPPA privacy safeguards. |
-| <img src="https://cdn.simpleicons.org/apple/A2AAAD" height="14" alt="Apple"> **Apple**<br>Software Engineer Intern<br>*Summer 2026* | Built and productionized AI video generation for an internal platform with 200K+ users, making the end-to-end workflow 4× faster. Integrated 15+ HeyGen APIs and worked with HeyGen on Apple's API requirements. |
-| 🚀 **R&D Venture Studio**<br>Software Engineer<br>*2025 – 2026* | Startup accelerator. Built an end-to-end e-commerce automation platform with inventory sync, supplier selection, delivery tracking, and analytics on every stage. |
-| 🌍 **Boundary RSS**<br>Software Engineer Intern<br>*Summer 2025* | Trained CNNs on 5 TB+ of seismic data to find hydrocarbon boundaries, with 23% better detection accuracy. Used 3D viscoelastic modeling and Kirchhoff migration to make depth conversion 38.8% faster. |
+<table>
+<tr><th width="320" align="left">Role</th><th align="left">What I did</th></tr>
+<tr><td>🌊 <b>Purdue&nbsp;IEEE&nbsp;ROV</b><br>Vice&nbsp;President&nbsp;+&nbsp;Software<br><i>2024&nbsp;–&nbsp;now</i></td>
+<td>Real-time underwater object detection (92.6% accuracy), stereo depth with 18% less error, and 3D point clouds from depth maps.</td></tr>
+<tr><td>🏛️ <b>Pantheon</b><br>CTO<br><i>2024&nbsp;–&nbsp;Nov&nbsp;2026</i></td>
+<td>Led a 5-person team on an edtech platform used by 12,000+ students at 50+ high schools, with &lt;30 ms responses at 500 concurrent users.</td></tr>
+<tr><td><img src="https://cdn.simpleicons.org/apple/A2AAAD" height="14" alt="Apple"> <b>Apple</b><br>Software&nbsp;Engineer&nbsp;Intern<br><i>Summer&nbsp;2026</i></td>
+<td>Built and shipped AI video generation for an internal platform with 200K+ users, making the workflow 4× faster.</td></tr>
+<tr><td>🚀 <b>R&amp;D&nbsp;Venture&nbsp;Studio</b><br>Software&nbsp;Engineer<br><i>2025&nbsp;–&nbsp;2026</i></td>
+<td>Startup accelerator. Built an e-commerce automation platform covering inventory sync, supplier selection and delivery tracking.</td></tr>
+<tr><td>🌍 <b>Boundary&nbsp;RSS</b><br>Software&nbsp;Engineer&nbsp;Intern<br><i>Summer&nbsp;2025</i></td>
+<td>Trained CNNs on 5 TB+ of seismic data, improving hydrocarbon boundary detection by 23%.</td></tr>
+</table>
 
 ## 🔭 Things I've built
 

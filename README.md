@@ -1,6 +1,6 @@
 # Hey, I'm Tanay 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F97316&width=640&lines=AI+%40+Purdue;Evolving+race+car+drivers+in+TORCS;CTO+%40+Pantheon+%E2%80%94+12%2C000%2B+students;Building+vision+for+an+underwater+robot)](https://etanayjain.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F97316&width=640&lines=AI+%40+Purdue;Evolving+race+car+drivers+in+TORCS;Ex-SWE+intern+%40+Apple+%C2%B7+ex-CTO+%40+Pantheon;Building+vision+for+an+underwater+robot)](https://etanayjain.com)
 
 [![Website](https://img.shields.io/badge/etanayjain.com-111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://etanayjain.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanay-jain27/)
@@ -28,26 +28,13 @@ looking for summer 2027 internships
 
 ## 🧭 Where I've worked
 
-**🏛️ Pantheon** · CTO · *2024 – now*<br>
-Leading a 5-person team building an edtech platform used by 12,000+ students across 50+ high schools.
-Built on Next.js + Supabase + Vercel, with server responses under 30 ms at 500 concurrent users. Every
-endpoint has Redis rate limiting, and the platform has FERPA/COPPA privacy safeguards.
-
-**🌊 Purdue IEEE ROV** · Vice President + Software · *2024 – now*<br>
-Computer vision for our underwater robot. I built a real-time object detection pipeline (92.6% accuracy) and stereo depth estimation with 18% less error.
-Depth maps become 3D point clouds, and I added 360° photosphere stitching for underwater visualization.
-
-**🍎 Apple** · Software Engineer Intern · *Summer 2026*<br>
-Built and productionized AI video generation for an internal platform with 200K+ users and made the end-to-end workflow 4× faster.
-Integrated 15+ HeyGen APIs and worked with HeyGen on Apple's API requirements.
-
-**🚀 R&D Venture Studio** (startup accelerator) · Software Engineer · *2025 – 2026*<br>
-Built an end-to-end e-commerce automation platform with inventory sync, supplier selection,
-delivery tracking, and analytics on every stage.
-
-**🌍 Boundary RSS** · Software Engineer Intern · *Summer 2025*<br>
-Trained CNNs on 5 TB+ of seismic data to find hydrocarbon boundaries, with 23% better detection accuracy. Used 3D viscoelastic modeling
-and Kirchhoff migration to make depth conversion 38.8% faster.
+| Role | What I did |
+|:---|:---|
+| 🌊 **Purdue IEEE ROV**<br>Vice President + Software<br>*2024 – now* | Computer vision for our underwater robot. I built a real-time object detection pipeline (92.6% accuracy) and stereo depth estimation with 18% less error. Depth maps become 3D point clouds, and I added 360° photosphere stitching for underwater visualization. |
+| 🏛️ **Pantheon**<br>CTO<br>*2024 – Nov 2026* | Led a 5-person team building an edtech platform used by 12,000+ students across 50+ high schools. Built on Next.js + Supabase + Vercel, with server responses under 30 ms at 500 concurrent users, Redis rate limiting on every endpoint, and FERPA/COPPA privacy safeguards. |
+| <img src="https://cdn.simpleicons.org/apple/A2AAAD" height="14" alt="Apple"> **Apple**<br>Software Engineer Intern<br>*Summer 2026* | Built and productionized AI video generation for an internal platform with 200K+ users, making the end-to-end workflow 4× faster. Integrated 15+ HeyGen APIs and worked with HeyGen on Apple's API requirements. |
+| 🚀 **R&D Venture Studio**<br>Software Engineer<br>*2025 – 2026* | Startup accelerator. Built an end-to-end e-commerce automation platform with inventory sync, supplier selection, delivery tracking, and analytics on every stage. |
+| 🌍 **Boundary RSS**<br>Software Engineer Intern<br>*Summer 2025* | Trained CNNs on 5 TB+ of seismic data to find hydrocarbon boundaries, with 23% better detection accuracy. Used 3D viscoelastic modeling and Kirchhoff migration to make depth conversion 38.8% faster. |
 
 ## 🔭 Things I've built
 

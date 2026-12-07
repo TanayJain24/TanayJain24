@@ -30,15 +30,15 @@ looking for new startup opportunities
 
 <table>
 <tr><th align="left">Role</th><th align="left">What I did</th></tr>
-<tr><td>🌊 <b>Purdue&nbsp;IEEE&nbsp;ROV</b><br>Vice&nbsp;President&nbsp;+&nbsp;Software<br><i>2024&nbsp;–&nbsp;now</i></td>
+<tr><td>🌊 <b>Purdue&nbsp;IEEE&nbsp;ROV</b><br>Vice&nbsp;President&nbsp;+&nbsp;Software<br><i>Aug&nbsp;2024&nbsp;–&nbsp;now</i></td>
 <td>Real-time underwater object detection (92.6% accuracy), stereo depth with 18% less error, and 3D point clouds from depth maps.</td></tr>
-<tr><td>🏛️ <b>Pantheon</b><br>CTO<br><i>2024&nbsp;–&nbsp;Nov&nbsp;2026</i></td>
-<td>Led a 5-person team on an edtech platform used by 12,000+ students at 50+ high schools, with &lt;30 ms responses at 500 concurrent users.</td></tr>
-<tr><td><img src="https://cdn.simpleicons.org/apple/A2AAAD" height="14" alt="Apple"> <b>Apple</b><br>Software&nbsp;Engineer&nbsp;Intern<br><i>Summer&nbsp;2026</i></td>
-<td>Built and shipped AI video generation for an internal platform with 200K+ users, making the workflow 4× faster.</td></tr>
+<tr><td>🏛️ <b>Pantheon&nbsp;Prep</b><br>CTO<br><i>Aug&nbsp;–&nbsp;Nov&nbsp;2026</i></td>
+<td>Led a 7-engineer team scaling an edtech startup from 0 to 70+ schools and 2,000 users, and cut peak-load latency 93% (5 s → 350 ms).</td></tr>
+<tr><td><img src="https://cdn.simpleicons.org/apple/A2AAAD" height="14" alt="Apple"> <b>Apple</b><br>Software&nbsp;Engineer&nbsp;Intern<br><i>May&nbsp;–&nbsp;Aug&nbsp;2026</i></td>
+<td>Built AI video generation workflows for a 200K+ user internal platform (4× faster content creation). Showcased to Apple's CIO.</td></tr>
 <tr><td>🚀 <b>R&amp;D&nbsp;Venture&nbsp;Studio</b><br>Software&nbsp;Engineer<br><i>2025&nbsp;–&nbsp;2026</i></td>
 <td>Startup accelerator. Built an e-commerce automation platform covering inventory sync, supplier selection and delivery tracking.</td></tr>
-<tr><td>🌍 <b>Boundary&nbsp;RSS</b><br>Software&nbsp;Engineer&nbsp;Intern<br><i>Summer&nbsp;2025</i></td>
+<tr><td>🌍 <b>Boundary&nbsp;RSS</b><br>Software&nbsp;Engineer&nbsp;Intern<br><i>May&nbsp;–&nbsp;Aug&nbsp;2025</i></td>
 <td>Trained CNNs on 5 TB+ of seismic data, improving hydrocarbon boundary detection by 23%.</td></tr>
 </table>
 
